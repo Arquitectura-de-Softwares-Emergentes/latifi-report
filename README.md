@@ -23,7 +23,7 @@
 | Burga Loarte Anaely | U202118264 |
 | Vilca Valverde Fiorella Angela | U20211e417 |
 
-<strong>16 de septiembre de 2026</strong><br>
+<strong>Noviembre de 2026</strong><br>
 </div>
 <div style="page-break-after: always;"></div>
 
@@ -57,6 +57,7 @@
 | 3.3 | 15/11/2026 | Juan Angulo | Wireframes de la aplicación (6.4.1, 45 pantallas de Anaely Burga), wireflows rehechos sobre esos wireframes (6.4.2) y mock-ups del diseño final (6.4.3, 38 pantallas). |
 | 3.4 | 15/11/2026 | Juan Angulo | Prototipo en modo Demo (6.5), evidencia de despliegue de los cuatro productos (7.2.1.7), analíticos de colaboración del Sprint 1 (7.2.1.8), introducción de 7.3, URL de la API y de Swagger en los diagramas C4, conclusiones del Sprint 1 y Anexo A con la entrega TB2. |
 | 3.5 | 15/11/2026 | Juan Angulo | Student Outcome de TB2 de Juan Angulo, capturas del historial de commits de los cinco repositorios y corrección del número de tareas del Sprint Backlog 1. |
+| 3.6 | 29/11/2026 | Juan Angulo | Entrega TF1: Sprint 2 (7.2.2) con las mejoras de la evaluación heurística, demostraciones de validación, seguimiento de 7.3.3, conclusiones y recomendaciones finales, Student Outcome de TF1 de Juan Angulo y correcciones de enlaces y nombres. |
 
 # Project Report Collaboration Insights
 
@@ -69,6 +70,8 @@ El Project Report se redacta en Markdown, con `README.md` como archivo principal
 **TP1.** Fabrizio Quiroz redactó las Style Guidelines (6.1) y los Navigation Systems (6.2.5). Juan Angulo elaboró el Capítulo V completo y los Organization Systems, Labeling Systems, Searching Systems y SEO Tags and Meta Tags (6.2.1 a 6.2.4). Anaely Burga elaboró el Wireframe y el Mock-up de la landing page (6.3). Cada aporte queda registrado por commit y es coherente con el Registro de Versiones.
 
 **TB2.** Juan Angulo desarrolló la aplicación Android y sus pruebas automatizadas, implementó la landing page, LatiFi API y los smart contracts, y desplegó los cuatro productos (7.2.1). Anaely Burga elaboró los 45 wireframes de la aplicación (6.4.1). Fabrizio Quiroz redactó el borrador de los user flows (6.4.4), del prototipo (6.5) y del Capítulo VII. Fiorella Vilca mantuvo el perfil del equipo en el repositorio del informe. El historial de commits de cada repositorio, en 7.2.1.8, respalda estos aportes.
+
+**TF1.** Juan Angulo planificó e implementó el Sprint 2 en `latifi-android`: las cinco mejoras que salieron de la evaluación heurística, sus pruebas, la release v0.3.0 y los videos de demostración. También actualizó el informe y la presentación final.
 
 Las capturas siguientes muestran los analíticos del repositorio del informe en GitHub al 8 de octubre de 2026. En ellas aparecen los cuatro integrantes del equipo como contribuidores: Sve-nnN (Juan Angulo), Relycloud (Fabrizio Quiroz), userxx1000 (Anaely Burga) y fiore-prac (Fiorella Vilca).
 
@@ -176,12 +179,21 @@ Las capturas siguientes muestran los analíticos del repositorio del informe en 
       - [7.2.1.6. Services Documentation Evidence for Sprint Review.](#7216-services-documentation-evidence-for-sprint-review)
       - [7.2.1.7. Software Deployment Evidence for Sprint Review.](#7217-software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint.](#7218-team-collaboration-insights-during-sprint)
+    - [7.2.2. Sprint 2](#722-sprint-2)
+      - [7.2.2.1. Sprint Planning 2.](#7221-sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2.](#7222-sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review.](#7223-development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review.](#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review.](#7225-execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review.](#7226-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review.](#7227-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint.](#7228-team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews](#73-validation-interviews)
     - [7.3.1. Diseño de Entrevistas](#731-diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas](#732-registro-de-entrevistas)
     - [7.3.3. Evaluaciones según heurísticas](#733-evaluaciones-según-heurísticas)
   - [7.4. Video About-the-Product](#74-video-about-the-product)
-- [Avance de Conclusiones](#avance-de-conclusiones)
+- [Conclusiones](#conclusiones)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
   - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
@@ -200,8 +212,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones                                                                                                                                                                                                                                                                                                                                                               |
 |---|---|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | Quiroz Zambrano, Fabrizio Javier<br><br>Contribuí a la preparación y exposición oral de la parte correspondiente del proyecto, comunicando de forma clara y objetiva los resultados obtenidos ante un público con distintos niveles de familiaridad con el tema, adaptando el lenguaje técnico según la audiencia.<br><br>*TB2: Preparé la presentación del avance y el guion de exposición del equipo, resumiendo los capítulos VI y VII en pocas diapositivas con solo la información más importante. Expuse la configuración del entorno de desarrollo, la gestión del código con GitFlow y Conventional Commits, el Sprint 1 y la evidencia de desarrollo y pruebas, presentando cada tema con una idea principal y cifras concretas, como los 103 story points, las 54 tareas y las pruebas automáticas de cada producto, para que el evaluador técnico y quien no conoce las herramientas sigan el mismo hilo.*<br><br>Angulo, Juan Carlos<br><br>*Expuse el problema que motiva a LatiFi y la solución que el equipo propone: la dificultad de los emprendedores no bancarizados para acceder a un microcrédito y cómo una billetera con préstamos sobre blockchain reduce esa barrera. Adapté el nivel de detalle técnico al público, usando ejemplos cotidianos con quienes no conocen blockchain y términos más precisos con quienes sí.*<br><br>*TB2: Produje el video About-the-Product de 1:42, dirigido a visitantes de la landing page sin formación técnica. También preparé la exposición del avance con el producto ya funcionando: la aplicación Android, la API con su Swagger y los contratos en Polygon Amoy. Ajusté el contenido a cada oyente: arquitectura y pruebas para la evaluación técnica, y el recorrido del prestatario, con montos en soles, para quien no conoce blockchain.*<br><br>Burga Loarte, Anaely<br><br>*Presenté y defendí de manera síncrona la arquitectura de dominios, el mapeo estratégico y los flujos asíncronos on-chain/off-chain de LatiFi frente al equipo de proyecto, traduciendo diagramas de EventStorming y acoplamientos (U/D ACL, Conformist) a lenguaje de negocio para evaluadores técnicos y de producto.* | Quiroz Zambrano, Fabrizio Javier<br><br> La exposición oral me permitió reforzar mi capacidad de transmitir resultados de forma clara y objetiva a audiencias diversas, ajustando el nivel de detalle técnico según el público.<br><br>*TB2: Resumir dos capítulos en una presentación corta me obligó a decidir qué información es esencial y cuál sobra. Concluyo que una exposición técnica es más clara cuando cada diapositiva transmite una sola idea respaldada por un dato concreto, en lugar de repetir todo el contenido del informe.*<br><br>Angulo, Juan Carlos<br>*Exponer el problema completo me obligó a explicarlo con claridad y sin rodeos, y a reconocer qué conceptos de blockchain necesitan más contexto según quién escucha. Concluyo que comunicar bien el porqué de la solución es tan importante como describir cómo funciona.*<br><br>*TB2: Hacer el video para alguien sin conocimientos de blockchain me mostró que el producto funcionando explica el valor más rápido que un diagrama: basta ver a un prestatario pedir un préstamo y leer su cuota en soles. Concluyo que una exposición debe seguir el recorrido de cada audiencia y no la estructura interna del sistema.*<br><br>Burga Loarte, Anaely<br>*Sustentar la topología de Bounded Contexts y los flujos cross-boundary permitió alinear la visión táctica/estratégica del equipo, validando que las restricciones Web3 (Polygon Amoy) se comuniquen sin ruido conceptual a perfiles no especializados en blockchain* |
-| **Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | Quiroz Zambrano, Fabrizio Javier<br><br>Participé en la redacción de secciones del informe, cuidando que el contenido fuera claro, objetivo y comprensible para lectores con diferentes niveles de conocimiento técnico del proyecto.<br><br>*TB2: Corregí la numeración y las plantillas de los capítulos VI y VII según el enunciado del proyecto, y redacté los user flows (6.4.4), la configuración del software (7.1.1 a 7.1.4), el Sprint Planning y el Sprint Backlog (7.2.1.1 y 7.2.1.2), las evidencias de desarrollo, pruebas, ejecución y documentación de servicios (7.2.1.3 a 7.2.1.6) y el diseño de entrevistas (7.3.1). Armé el tablero del Sprint 1 a partir del backlog del informe y revisé los enlaces e imágenes del documento antes de cada entrega, para que cada afirmación tenga una evidencia que el lector pueda abrir.*<br><br>Angulo, Juan Carlos<br><br>*Redacté las secciones del informe que me correspondieron: Startup Profile, Solution Profile con el proceso Lean UX, segmentos objetivo, análisis de competidores y diseño de entrevistas. Escribí cada apartado para que lo entienda tanto un lector técnico como uno de negocio, y mantuve el repositorio con GitFlow para que los aportes del equipo queden ordenados y trazables.*<br><br>*TB2: Desarrollé la aplicación Android de LatiFi y sus pruebas automatizadas, y redacté las secciones del informe que documentan ese trabajo: implementación y despliegue del Sprint 1 (7.2.1.7 y 7.2.1.8), wireflows (6.4.2), mock-ups (6.4.3) y prototipo (6.5). Cada URL y cada cifra del informe se puede comprobar. Además integré los aportes de mis compañeros en un solo documento y corregí una cifra mía que no coincidía con el backlog.*<br><br>Burga Loarte, Anaely<br><br>*Redacté y estructuré formalmente en Markdown los apartados del Capítulo IV (arquitectura de dominio, modelado estratégico/táctico, justificación start-with-value de los 5 bounded contexts y especificación de flujos de mensajes), integrando especificaciones técnicas rigurosas legibles por perfiles de ingeniería y stakeholders.* | Quiroz Zambrano, Fabrizio Javier<br><br>La redacción de estas secciones contribuyó a fortalecer mi habilidad de comunicar resultados por escrito de manera clara y objetiva, adaptando el lenguaje a distintos tipos de lector.<br><br>*TB2: Documentar la implementación me enseñó que un informe técnico se vuelve confiable cuando cada sección se apoya en evidencia verificable, como commits, capturas, enlaces y tablas que coinciden entre sí. Concluyo que revisar la consistencia entre el informe, el tablero y los repositorios es tan importante como redactar el contenido.*<br><br>Angulo, Juan Carlos<br>*Redactar mi parte del informe me mostró que un documento técnico funciona cuando cada afirmación se sustenta y el lenguaje se ajusta al lector. Concluyo que una redacción ordenada y consistente facilita que el equipo y los evaluadores sigan el razonamiento del proyecto.*<br><br>*TB2: Redactar la evidencia de despliegue me enseñó a escribir solo lo que puedo comprobar: cada URL y cada cifra del informe sale de una verificación que otra persona puede repetir. Concluyo que un informe técnico gana credibilidad cuando separa con claridad lo que está hecho de lo que sigue pendiente.*<br><br>Burga Loarte, Anaely<br>*La estructuración del documento técnico con rigor formal consolidó la trazabilidad entre los drivers de arquitectura (DR-01) y la modelación de dominios, facilitando la auditoría y replicabilidad del diseño del sistema LatiFi.* |
+| **Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | Quiroz Zambrano, Fabrizio Javier<br><br>Contribuí a la preparación y exposición oral de la parte correspondiente del proyecto, comunicando de forma clara y objetiva los resultados obtenidos ante un público con distintos niveles de familiaridad con el tema, adaptando el lenguaje técnico según la audiencia.<br><br>*TB2: Preparé la presentación del avance y el guion de exposición del equipo, resumiendo los capítulos VI y VII en pocas diapositivas con solo la información más importante. Expuse la configuración del entorno de desarrollo, la gestión del código con GitFlow y Conventional Commits, el Sprint 1 y la evidencia de desarrollo y pruebas, presentando cada tema con una idea principal y cifras concretas, como los 103 story points, las 54 tareas y las pruebas automáticas de cada producto, para que el evaluador técnico y quien no conoce las herramientas sigan el mismo hilo.*<br><br>Angulo, Juan Carlos<br><br>*Expuse el problema que motiva a LatiFi y la solución que el equipo propone: la dificultad de los emprendedores no bancarizados para acceder a un microcrédito y cómo una billetera con préstamos sobre blockchain reduce esa barrera. Adapté el nivel de detalle técnico al público, usando ejemplos cotidianos con quienes no conocen blockchain y términos más precisos con quienes sí.*<br><br>*TB2: Produje el video About-the-Product de 1:42, dirigido a visitantes de la landing page sin formación técnica. También preparé la exposición del avance con el producto ya funcionando: la aplicación Android, la API con su Swagger y los contratos en Polygon Amoy. Ajusté el contenido a cada oyente: arquitectura y pruebas para la evaluación técnica, y el recorrido del prestatario, con montos en soles, para quien no conoce blockchain.*<br><br>*TF1: Preparé la presentación final con las demostraciones en video de la aplicación y un guion por integrante. Organicé la exposición para que cada tema empiece por el problema de la persona usuaria y siga con la decisión técnica, de modo que un público con distinta experiencia en blockchain pueda seguirla.*<br><br>Burga Loarte, Anaely<br><br>*Presenté y defendí de manera síncrona la arquitectura de dominios, el mapeo estratégico y los flujos asíncronos on-chain/off-chain de LatiFi frente al equipo de proyecto, traduciendo diagramas de EventStorming y acoplamientos (U/D ACL, Conformist) a lenguaje de negocio para evaluadores técnicos y de producto.* | Quiroz Zambrano, Fabrizio Javier<br><br> La exposición oral me permitió reforzar mi capacidad de transmitir resultados de forma clara y objetiva a audiencias diversas, ajustando el nivel de detalle técnico según el público.<br><br>*TB2: Resumir dos capítulos en una presentación corta me obligó a decidir qué información es esencial y cuál sobra. Concluyo que una exposición técnica es más clara cuando cada diapositiva transmite una sola idea respaldada por un dato concreto, en lugar de repetir todo el contenido del informe.*<br><br>Angulo, Juan Carlos<br>*Exponer el problema completo me obligó a explicarlo con claridad y sin rodeos, y a reconocer qué conceptos de blockchain necesitan más contexto según quién escucha. Concluyo que comunicar bien el porqué de la solución es tan importante como describir cómo funciona.*<br><br>*TB2: Hacer el video para alguien sin conocimientos de blockchain me mostró que el producto funcionando explica el valor más rápido que un diagrama: basta ver a un prestatario pedir un préstamo y leer su cuota en soles. Concluyo que una exposición debe seguir el recorrido de cada audiencia y no la estructura interna del sistema.*<br><br>Burga Loarte, Anaely<br>*Sustentar la topología de Bounded Contexts y los flujos cross-boundary permitió alinear la visión táctica/estratégica del equipo, validando que las restricciones Web3 (Polygon Amoy) se comuniquen sin ruido conceptual a perfiles no especializados en blockchain* |
+| **Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | Quiroz Zambrano, Fabrizio Javier<br><br>Participé en la redacción de secciones del informe, cuidando que el contenido fuera claro, objetivo y comprensible para lectores con diferentes niveles de conocimiento técnico del proyecto.<br><br>*TB2: Corregí la numeración y las plantillas de los capítulos VI y VII según el enunciado del proyecto, y redacté los user flows (6.4.4), la configuración del software (7.1.1 a 7.1.4), el Sprint Planning y el Sprint Backlog (7.2.1.1 y 7.2.1.2), las evidencias de desarrollo, pruebas, ejecución y documentación de servicios (7.2.1.3 a 7.2.1.6) y el diseño de entrevistas (7.3.1). Armé el tablero del Sprint 1 a partir del backlog del informe y revisé los enlaces e imágenes del documento antes de cada entrega, para que cada afirmación tenga una evidencia que el lector pueda abrir.*<br><br>Angulo, Juan Carlos<br><br>*Redacté las secciones del informe que me correspondieron: Startup Profile, Solution Profile con el proceso Lean UX, segmentos objetivo, análisis de competidores y diseño de entrevistas. Escribí cada apartado para que lo entienda tanto un lector técnico como uno de negocio, y mantuve el repositorio con GitFlow para que los aportes del equipo queden ordenados y trazables.*<br><br>*TB2: Desarrollé la aplicación Android de LatiFi y sus pruebas automatizadas, y redacté las secciones del informe que documentan ese trabajo: implementación y despliegue del Sprint 1 (7.2.1.7 y 7.2.1.8), wireflows (6.4.2), mock-ups (6.4.3) y prototipo (6.5). Cada URL y cada cifra del informe se puede comprobar. Además integré los aportes de mis compañeros en un solo documento y corregí una cifra mía que no coincidía con el backlog.*<br><br>*TF1: Redacté el Sprint 2 y el seguimiento de la evaluación heurística, relacionando cada hallazgo con el cambio, su commit y su evidencia. Reescribí en lenguaje simple los textos de la aplicación sobre la firma, el atraso en los pagos, tUSD y la solicitud publicada.*<br><br>Burga Loarte, Anaely<br><br>*Redacté y estructuré formalmente en Markdown los apartados del Capítulo IV (arquitectura de dominio, modelado estratégico/táctico, justificación start-with-value de los 5 bounded contexts y especificación de flujos de mensajes), integrando especificaciones técnicas rigurosas legibles por perfiles de ingeniería y stakeholders.* | Quiroz Zambrano, Fabrizio Javier<br><br>La redacción de estas secciones contribuyó a fortalecer mi habilidad de comunicar resultados por escrito de manera clara y objetiva, adaptando el lenguaje a distintos tipos de lector.<br><br>*TB2: Documentar la implementación me enseñó que un informe técnico se vuelve confiable cuando cada sección se apoya en evidencia verificable, como commits, capturas, enlaces y tablas que coinciden entre sí. Concluyo que revisar la consistencia entre el informe, el tablero y los repositorios es tan importante como redactar el contenido.*<br><br>Angulo, Juan Carlos<br>*Redactar mi parte del informe me mostró que un documento técnico funciona cuando cada afirmación se sustenta y el lenguaje se ajusta al lector. Concluyo que una redacción ordenada y consistente facilita que el equipo y los evaluadores sigan el razonamiento del proyecto.*<br><br>*TB2: Redactar la evidencia de despliegue me enseñó a escribir solo lo que puedo comprobar: cada URL y cada cifra del informe sale de una verificación que otra persona puede repetir. Concluyo que un informe técnico gana credibilidad cuando separa con claridad lo que está hecho de lo que sigue pendiente.*<br><br>Burga Loarte, Anaely<br>*La estructuración del documento técnico con rigor formal consolidó la trazabilidad entre los drivers de arquitectura (DR-01) y la modelación de dominios, facilitando la auditoría y replicabilidad del diseño del sistema LatiFi.* |
 <div style="page-break-after: always;"></div>
 ## Capítulo I: Introducción
 
@@ -224,7 +236,7 @@ El alcance de LatiFi en este informe es acotado: se trata del proyecto final del
 | <img src="docs/assets/members/juan-angulo.jpg" alt="Foto de Juan Carlos Angulo" width="110"/><br>**Angulo, Juan Carlos - U202317692** | Estudiante de Ingeniería de Software en séptimo ciclo. Le apasiona aprender tecnologías nuevas y construir soluciones aplicadas a problemas reales, y en este curso le entusiasma especialmente trabajar con blockchain. |
 | <img src="docs/assets/members/fabrizio.jpg" alt="Foto de Fabrizio Quiroz" width="110"/><br>**Quiroz Zambrano, Fabrizio Javier - U202213406** | Estudiante de Ingeniería de Software, con interés en el desarrollo de aplicaciones móviles y en arquitectura de software. Contribuye al proyecto en el desarrollo técnico y la documentación del informe. |
 | <img src="https://res.cloudinary.com/dx0i2vioe/image/upload/v1794789773/photo_zqbigd.png" alt="Foto de Anaely Burga" width="110"/><br>**Burga Loarte, Anaely - U202118264** | Estudiante de Ingeniería de Software enfocada en la experiencia de usuario y la lógica de negocio en la interfaz. Contribuye en la interfaz de usuario y la coordinación general de la app. |
-| <img src="docs/assets/members/fiorella.jpg" alt="Foto de Fiorella Vilca" width="110"/><br>**Vilca Valverde, Fiorella Angela - U20211E417** | Estudiante de Ingeniería de Software, con interés en el análisis de datos. Contribuye al proyecto en el desarrollo técnico y la documentación del informe. |
+| **Vilca Valverde, Fiorella Angela - U20211E417** | Estudiante de Ingeniería de Software, con interés en el análisis de datos. Contribuye al proyecto en el desarrollo técnico y la documentación del informe. |
 
 El video About-the-Team presenta a cada integrante del equipo y las responsabilidades que asumió en el proyecto.
 
@@ -1222,6 +1234,8 @@ Las siguientes decisiones, ya adoptadas por el equipo durante el diseño técnic
 ### 4.2. Strategic-Level Domain-Driven Design
 
 #### Bounded Contexts
+
+> En la implementación, las responsabilidades que este diseño asigna a `LoanAgreement` y `LoanFactory` viven en un único contrato, `LoanBook`.
 
 Se adoptan los cinco bounded contexts identificados durante la investigación de arquitectura como propuesta de partida para el diseño estratégico de LatiFi:
 
@@ -3894,7 +3908,7 @@ La solución se despliega en cuatro destinos, uno por producto digital: la landi
 | Destino | GitHub Pages |
 | Disparador | Push a `main` (merge de un release) o ejecución manual del workflow |
 | Workflow | `.github/workflows/pages.yml` |
-| URL publicada | https://arquitectura-de-softwares-emergentes.github.io/latifi-landing/ (inglés) y https://arquitectura-de-softwares-emergentes.github.io/latifi-landing/es/ (español) |
+| URL publicada | https://arquitectura-de-softwares-emergentes.github.io/latifi-landing/ (español) y https://arquitectura-de-softwares-emergentes.github.io/latifi-landing/en/ (inglés) |
 
 Pasos para el despliegue:
 
@@ -4565,6 +4579,108 @@ Las capturas siguientes muestran el historial de commits de la rama `develop` de
 ![Historial de commits de la rama develop de latifi-report](resources/Cap7/analytics/commits-latifi-report.png)
 
 
+#### 7.2.2. Sprint 2
+
+El Sprint 2 se desarrolló el 29 de noviembre de 2026. Tomó los cinco problemas de la evaluación heurística (7.3.3) y los resolvió en la aplicación Android. Los smart contracts, LatiFi API y la landing page no cambiaron de versión.
+
+##### 7.2.2.1. Sprint Planning 2.
+
+La planificación fue un trabajo individual de Juan Angulo, sin reunión del equipo, a partir de los hallazgos de 7.3.3.
+
+| Sprint # | Sprint 2 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 2026-11-29 |
+| Time | Sin reunión síncrona |
+| Location | Planificación asíncrona |
+| Prepared By | Angulo Abud, Juan Carlos |
+| Attendees (to planning meeting) | Angulo Abud, Juan Carlos |
+| Sprint 1 Review Summary | El Sprint 1 entregó los cuatro productos digitales y las 54 tareas de su backlog. La sesión de validación y la evaluación heurística encontraron cinco problemas de usabilidad en el recorrido del prestatario. |
+| Sprint 1 Retrospective Summary | La implementación se concentró en una sola persona. La mejora acordada para la continuidad del proyecto es repartir el desarrollo entre los cuatro integrantes. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Nuestro foco está en resolver los cinco hallazgos de usabilidad del prestatario. Creemos que esto reduce las dudas y el temor al conectar la billetera y al publicar una solicitud. Lo confirmaremos cuando una nueva sesión de validación complete el recorrido sin esas dudas. |
+| Sprint 2 Velocity | Sin story points nuevos: el sprint corrige historias ya entregadas |
+| Sum of Story Points | 0 story points nuevos |
+
+##### 7.2.2.2. Sprint Backlog 2.
+
+El backlog del sprint se gestionó en la tabla siguiente y en el pull request [#28](https://github.com/Arquitectura-de-Softwares-Emergentes/latifi-android/pull/28).
+
+| User Story Id | Work-Item / Task Id | Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---|
+| US-AUTH-01 | T2-01 | Guía para conseguir una billetera | Texto bajo el enlace y guía en pasos numerados (hallazgo 1). | 1 | Juan Angulo | Done |
+| US-LEND-01 | T2-02 | Aviso sobre atrasos | Bloque «¿Y si me atraso?» antes de publicar, con enlace a los términos (hallazgo 2). | 1 | Juan Angulo | Done |
+| US-AUTH-03 | T2-03 | Confirmación en lenguaje simple | Nuevo texto de la hoja de inicio de sesión y línea destacada sobre costo cero (hallazgo 3). | 1 | Juan Angulo | Done |
+| US-LEND-06 | T2-04 | Explicación de tUSD | Qué es tUSD, valor de 1 tUSD y monto local con más peso visual (hallazgo 4). | 1 | Juan Angulo | Done |
+| US-LEND-01 | T2-05 | Solicitud publicada | Quién puede fondear la solicitud y adónde llega el dinero (hallazgo 5). | 1 | Juan Angulo | Done |
+| US-LEND-01 | T2-06 | Pruebas de interfaz | Cuatro pruebas nuevas con Compose UI y verificaciones de accesibilidad. | 1 | Juan Angulo | Done |
+| US-LEND-01 | T2-07 | Demostraciones y release | Dos videos en un Pixel 9a, capturas y release v0.3.0. | 1 | Juan Angulo | Done |
+
+##### 7.2.2.3. Development Evidence for Sprint Review.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| latifi-android | develop | d778149 | fix(ui): apply the five usability findings of the validation session (#28) | Connect help, late payment notice, plain sign-in wording, tUSD explanation and a clearer published request, with UI tests. | 29/11/2026 |
+| latifi-android | main | 87e3473 | chore(release): 0.3.0 (#29) | Release 0.3.0 of LatiFi Wallet. | 29/11/2026 |
+
+Los commits de trabajo quedaron en el pull request [#28](https://github.com/Arquitectura-de-Softwares-Emergentes/latifi-android/pull/28), integrado por squash en `develop`.
+
+##### 7.2.2.4. Testing Suite Evidence for Sprint Review.
+
+| Tipo de prueba | Dónde se ejecutó | Resultado |
+|---|---|---|
+| Pruebas unitarias (JUnit) | Mac del equipo y job `ci` | 938 pruebas, 0 fallas |
+| Pruebas instrumentadas (Compose UI) | Emulador con API 34 en GitHub Actions | 262 pruebas, 0 fallas |
+| Pruebas instrumentadas (API 30) | Emulador en GitHub Actions | Job en `success` |
+| Lint de Android | Mac del equipo | Sin errores |
+
+Las pruebas nuevas cubren la línea de ayuda bajo «No tengo una billetera», el aviso de que la confirmación no mueve dinero, el bloque sobre atrasos con su enlace a los términos y la explicación de tUSD. La primera ejecución en CI detectó que la prueba del orden de lectura medía posiciones recortadas en pantallas pequeñas; el sprint la corrigió.
+
+En el Pixel 9a, con Android 17, la versión de Espresso del proyecto no ejecuta las pruebas instrumentadas, por lo que la evidencia válida es la de los emuladores de CI.
+
+##### 7.2.2.5. Execution Evidence for Sprint Review.
+
+Capturas tomadas el 29/11/2026 en un Pixel 9a, con la compilación debug en modo Demo (billetera simulada y datos de ejemplo).
+
+| Conectar billetera | Guía en pasos | Confirmación |
+|---|---|---|
+| <img src="resources/Cap7/7.2.2/v1-conectar.png" alt="Pantalla Conecta tu billetera con la línea de ayuda" width="230"/> | <img src="resources/Cap7/7.2.2/v2-ayuda.png" alt="Guía de cuatro pasos para obtener una billetera" width="230"/> | <img src="resources/Cap7/7.2.2/v3-firma.png" alt="Hoja Confirma que eres tú con la línea sobre costo cero" width="230"/> |
+
+| Explicación de tUSD | Aviso sobre atrasos | Solicitud publicada |
+|---|---|---|
+| <img src="resources/Cap7/7.2.2/v4-tusd.png" alt="Formulario con la explicación de tUSD y el monto en soles" width="230"/> | <img src="resources/Cap7/7.2.2/v5-atraso.png" alt="Bloque Y si me atraso antes de publicar" width="230"/> | <img src="resources/Cap7/7.2.2/v6-publicada.png" alt="Confirmación que explica quién fondea la solicitud" width="230"/> |
+
+**Demostraciones de validación (video, sin audio):**
+
+- [Demostración 1: conectar la billetera y confirmar la identidad](resources/Cap7/7.2.2/demo-validacion-1-billetera.mp4)
+- [Demostración 2: solicitar un préstamo con las mejoras](resources/Cap7/7.2.2/demo-validacion-2-solicitud.mp4)
+
+##### 7.2.2.6. Services Documentation Evidence for Sprint Review.
+
+El Sprint 2 no modificó LatiFi API. Sigue vigente el contrato OpenAPI 0.2.0 con los diez endpoints descritos en 7.2.1.6, publicado en https://latifi-api.juan-tech.com/swagger-ui/index.html. El 29/11/2026, `GET /actuator/health` respondió `200` con `{"status":"UP"}`.
+
+##### 7.2.2.7. Software Deployment Evidence for Sprint Review.
+
+| Producto | Versión | Estado al 29/11/2026 |
+|---|---|---|
+| Mobile Application | [v0.3.0](https://github.com/Arquitectura-de-Softwares-Emergentes/latifi-android/releases/tag/v0.3.0) | Release etiquetada en GitHub. El grupo de testers en Firebase App Distribution tiene la 0.2.1 |
+| Web Services (LatiFi API) | 0.2.0 | En línea en el VPS con Dokploy |
+| Landing Page | 0.5.1 | Publicada en GitHub Pages |
+| Smart Contracts | 0.2.0 | Desplegados en Polygon Amoy |
+
+Pasos de la release: el pull request de la funcionalidad se integró en `develop`, la rama `release/0.3.0` se integró en `main` y la etiqueta `v0.3.0` marca esa versión.
+
+##### 7.2.2.8. Team Collaboration Insights during Sprint.
+
+| Repositorio | Pull requests integrados en el sprint | Autor de los commits |
+|---|---|---|
+| latifi-android | #28 (funcionalidad) y #29 (release) | Juan Angulo |
+| latifi-report | Actualización TF1 del informe | Juan Angulo |
+
+Todo el trabajo del Sprint 2 lo realizó Juan Angulo. Los analíticos completos están en https://github.com/Arquitectura-de-Softwares-Emergentes/latifi-android/graphs/contributors.
+
+![Historial de commits de la rama develop de latifi-android tras el Sprint 2](resources/Cap7/7.2.2/commits-android-sprint2.png)
+
 ### 7.3. Validation Interviews
 
 Las entrevistas de validación ponen la landing page y la aplicación LatiFi Wallet frente a personas de los dos segmentos objetivo: el prestatario no bancarizado y el prestamista con capital ocioso. Cada persona recorre la landing, ejecuta las tareas de sus user flows y comenta en voz alta lo que entiende y lo que no. El equipo graba cada sesión con consentimiento, corrige los problemas de usabilidad que detecta y los clasifica con las heurísticas de 7.3.3. Esta sección diseña las sesiones (7.3.1), registra cada entrevista con su video (7.3.2) y evalúa el producto según heurísticas (7.3.3).
@@ -4813,6 +4929,18 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 
 - **Recomendación:** Añadir en la confirmación un texto que explique que la fondeará un prestamista verificado por su billetera, que el dinero llega directo a su billetera cuando eso ocurra y que recibirá una notificación.
 
+##### Seguimiento de las mejoras (Sprint 2)
+
+Los cinco cambios están en `latifi-android` v0.3.0. Falta repetir la validación con personas usuarias para medir su efecto.
+
+| # | Cambio aplicado | Antes | Después |
+|---|---|---|---|
+| 1 | Línea de ayuda y guía en cuatro pasos | <img src="resources/Cap7/7.2.1.5-app-02-conectar.png" alt="Pantalla anterior del hallazgo 1" width="190"/> | <img src="resources/Cap7/7.2.2/v1-conectar.png" alt="Pantalla corregida del hallazgo 1" width="190"/> |
+| 2 | Bloque «¿Y si me atraso?» con enlace a los términos | <img src="resources/Cap7/7.2.1.5-app-08-revisar-solicitud.png" alt="Pantalla anterior del hallazgo 2" width="190"/> | <img src="resources/Cap7/7.2.2/v5-atraso.png" alt="Pantalla corregida del hallazgo 2" width="190"/> |
+| 3 | «Confirmar que eres tú» y aviso de costo cero | <img src="resources/Cap7/7.2.1.5-app-03-firma.png" alt="Pantalla anterior del hallazgo 3" width="190"/> | <img src="resources/Cap7/7.2.2/v3-firma.png" alt="Pantalla corregida del hallazgo 3" width="190"/> |
+| 4 | Explicación de tUSD y soles más visibles | <img src="resources/Cap7/7.2.1.5-app-07-solicitar.png" alt="Pantalla anterior del hallazgo 4" width="190"/> | <img src="resources/Cap7/7.2.2/v4-tusd.png" alt="Pantalla corregida del hallazgo 4" width="190"/> |
+| 5 | Quién fondea y adónde llega el dinero. La app aún no envía notificaciones | <img src="resources/Cap7/7.2.1.5-app-09-solicitud-publicada.png" alt="Pantalla anterior del hallazgo 5" width="190"/> | <img src="resources/Cap7/7.2.2/v6-publicada.png" alt="Pantalla corregida del hallazgo 5" width="190"/> |
+
 ### 7.4. Video About-the-Product
 
 El video About-the-Product presenta LatiFi Wallet a los visitantes de la landing page y a los futuros usuarios de la aplicación. Muestra el problema que resuelve: emprendedores y trabajadores independientes que no acceden al crédito formal por falta de historial bancario, y personas con dinero ahorrado que no tienen una forma segura de prestarlo. Luego explica la propuesta de LatiFi: préstamos entre personas con reglas escritas en un smart contract, montos mostrados también en soles y una reputación que crece con cada pago puntual.
@@ -4830,7 +4958,7 @@ El video recorre la aplicación desde los dos roles. El prestatario conecta su b
 | Video en YouTube (incrustado en la landing page) | https://www.youtube.com/watch?v=e3YCgq88J7c |
 | Video en Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317692_upc_edu_pe/IQCWvvnKyTrYSqy4m8m8B7mZAeuBkeMfVYiNqZe-cEHl4-k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=3TPOwW |
 | Duración | 01:42                                       |
-# Avance de Conclusiones
+# Conclusiones
 
 Con las cuatro entrevistas realizadas, tres del segmento prestatario y una del prestamista, el equipo contrasta de forma preliminar los supuestos del Capítulo I. Los tres prestatarios confirman que el crédito formal les ofrece montos bajos o les exige documentos que no tienen, y que en esos casos recurren a su familia, a juntas o a un prestamista del barrio que, en un caso, cobra cerca de 10% semanal. Eso respalda el problema de acceso al crédito formal. En el segmento prestamista, el entrevistado ya presta excedentes a conocidos con una tasa base desde el 5% mensual y ahorra en stablecoins, lo que respalda la existencia de capital ocioso dispuesto a colocarse.
 
@@ -4839,6 +4967,16 @@ Ambos segmentos coinciden en un punto que sustenta la propuesta de valor: la con
 Estos resultados provienen de cuatro entrevistas, por lo que no permiten generalizar. El modelo de reputación se valida con el prototipo para contrastar el resto de las hipótesis del Lean UX Canvas.
 
 Con el Sprint 1, LatiFi pasó del diseño a un producto en funcionamiento. Los contratos `LoanBook` y `MockStablecoin` operan en Polygon Amoy, LatiFi API responde en https://latifi-api.juan-tech.com con el indexador de eventos activo, la landing page está publicada en GitHub Pages y la aplicación Android completa el ciclo de solicitud, fondeo, pago y reputación en modo Demo. Las 54 tareas del Sprint Backlog 1 quedaron terminadas. La lección principal es de organización: el siguiente sprint debe repartir la implementación entre todos los integrantes.
+
+Con el Sprint 2, el equipo cerró el primer ciclo de mejora: los cinco problemas de la evaluación heurística tienen un cambio implementado, probado y documentado en `latifi-android` v0.3.0. La evidencia de usabilidad sigue siendo limitada, porque la validación cuenta con una sola persona del segmento prestatario y ninguna del segmento prestamista.
+
+## Recomendaciones para la continuidad
+
+1. Repetir la validación con tres a cinco personas por segmento y comprobar el efecto de los cambios del Sprint 2.
+2. Añadir notificaciones para avisar al prestatario cuando alguien fondee su solicitud y antes de cada vencimiento.
+3. Auditar los smart contracts con un tercero antes de considerar una red principal o dinero real.
+4. Revisar el marco legal peruano de préstamos entre personas y de protección de datos personales.
+5. Repartir la implementación entre todos los integrantes desde el primer sprint.
 
 <div style="page-break-after: always;"></div>
 
