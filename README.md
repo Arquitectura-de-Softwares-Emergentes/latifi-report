@@ -58,7 +58,7 @@
 | 3.4 | 15/11/2026 | Juan Angulo | Prototipo en modo Demo (6.5), evidencia de despliegue de los cuatro productos (7.2.1.7), analíticos de colaboración del Sprint 1 (7.2.1.8), introducción de 7.3, URL de la API y de Swagger en los diagramas C4, conclusiones del Sprint 1 y Anexo A con la entrega TB2. |
 | 3.5 | 15/11/2026 | Juan Angulo | Student Outcome de TB2 de Juan Angulo, capturas del historial de commits de los cinco repositorios y corrección del número de tareas del Sprint Backlog 1. |
 | 3.6 | 29/11/2026 | Juan Angulo | Entrega TF1: Sprint 2 (7.2.2) con las mejoras de la evaluación heurística, demostraciones de validación, seguimiento de 7.3.3, conclusiones y recomendaciones finales, Student Outcome de TF1 de Juan Angulo y correcciones de enlaces y nombres. |
-| 3.7 | 04/12/2026 | Juan Angulo | Student Outcome de TF1 y entradas pendientes de los integrantes, exposición final en Collaboration Insights, estado de la distribución de la aplicación en 7.2.2.7 y Anexo A con la entrega TF1. |
+| 3.7 | 04/12/2026 | Juan Angulo | Student Outcome de TF1 y entradas pendientes de los integrantes, exposición final en Collaboration Insights, estado de la distribución de la aplicación en 7.2.2.7 y Anexo A con la entrega TF1 y el enlace del video de exposición. |
 
 # Project Report Collaboration Insights
 
@@ -5034,4 +5034,4 @@ Con el Sprint 2, el equipo cerró el primer ciclo de mejora: los cinco problemas
 |---|---|
 | TB1 | upc-pre-202602-si728-2620-9046-latifi-expo-tb1.mp4 |
 | TB2 | upc-pre-202602-si728-2620-9046-latifi-expo-tb2.mp4 |
-| TF1 | upc-pre-202602-si728-2620-9046-latifi-expo-tf1.mp4 |
+| TF1 | upc-pre-202602-si728-2620-9046-latifi-expo-tf1.mp4<br>https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317692_upc_edu_pe/IQCZ-SUVkWSbTazdAmP6C6mIAb-RzPo2wWL00xL2XJ2yIGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=34hXua |
